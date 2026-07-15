@@ -1,43 +1,32 @@
-# Vault — Expense Tracker
+# Expense Tracker
 
-A premium, modern expense tracker built with nothing but **HTML, CSS, and vanilla JavaScript**. No build tools, no frameworks, no installs — just open the page and it works.
+A simple expense tracker built using HTML, CSS and JavaScript.
 
-## How to run it
-
-1. Download / clone this folder.
-2. Double-click **`index.html`** (or right-click → Open with your browser).
-
-That's it. There is no server, no `npm install`, no build step. The app runs entirely in the browser and saves your data using `localStorage`, so your transactions are still there the next time you open it (on the same browser, same device).
-
-> The app loads two things from a CDN over the internet: Google Fonts (for the typography) and Chart.js (for the charts). If you're fully offline, the page still works — it just falls back to system fonts and the charts won't render.
-
-## Project structure
-
-```
-expense-tracker/
-├── index.html          → page structure & markup
-├── style.css            → all styling, themes, and animations
-├── script.js            → all app logic (data, rendering, charts, events)
-├── README.md             → this file
-└── assets/
-    ├── images/          → (empty, reserved for future use)
-    └── icons/            → (empty, reserved for future use — icons are inline SVG)
-```
+This project helps users keep track of their income and expenses with an easy-to-use interface. It includes charts for spending analysis and stores data in the browser using Local Storage.
 
 ## Features
 
-- **Dashboard** with a signature animated balance card, income/expenses/savings-rate stat cards, and two live charts.
-- **Add / edit / delete transactions** through a clean modal form.
-- **Categories** for both income (Salary, Freelance, Investment, Gift, Other) and expenses (Food, Transport, Shopping, Bills, Entertainment, Health, Education, Other).
-- **Search** by description or category, plus **filters** by type/category and **sorting** by date or amount.
-- **Charts** (via Chart.js): a monthly income vs. expenses bar chart, a category doughnut chart with legend, a net-balance trend line, and a top-categories breakdown.
-- **Dark mode** (default) and **light mode**, toggled from the sidebar, remembered across visits.
-- **Local storage** — all data persists in your browser, no account or backend required.
-- **Fully responsive** — sidebar collapses into a slide-out mobile menu below 768px.
-- **Sample data** is seeded the first time you open the app so the dashboard doesn't look empty; feel free to delete it and add your own.
+- Add, edit and delete transactions
+- Income and expense management
+- Search and filter transactions
+- Charts for spending analysis
+- Dark and light mode
+- Responsive design
+- Local Storage support
 
-## Notes for customizing
+## Built With
 
-- All colors, fonts, and spacing live at the top of `style.css` under `:root` (dark theme) and `body.light-mode` (light theme overrides) — change values there to re-theme the whole app.
-- Categories (names, icons, colors) are defined in one place near the top of `script.js`, inside the `CATEGORIES` object.
-- Everything is commented section-by-section in both `style.css` and `script.js` to make it easy to find what you're looking for.
+- HTML
+- CSS
+- JavaScript
+- Chart.js
+
+## Getting Started
+
+1. Download or clone the project.
+2. Open `index.html` in your browser.
+3. Start adding your transactions.
+
+## Author
+
+Asthamil
